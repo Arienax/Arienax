@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./github-readme-banner.webp" width="100%" alt="Industrial Motion" />
+</p>
+
 <table width="100%" align="center">
   <tr>
     <td>
